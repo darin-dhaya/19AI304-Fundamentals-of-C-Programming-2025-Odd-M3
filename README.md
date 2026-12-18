@@ -28,7 +28,11 @@ To formulate a C program to convert a decimal number into its binary equivalent 
 ### Step 8: 
    Stop
 # Program:
+<img width="1138" height="835" alt="11" src="https://github.com/user-attachments/assets/dc36df06-1fe8-4094-9b04-0c793b5f10eb" />
+
 # Output:
+<img width="1138" height="835" alt="11" src="https://github.com/user-attachments/assets/98262e9e-6ffd-414d-aa65-63ae9b0d0b9e" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -67,7 +71,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 9: 
   Stop
 # Program:
+<img width="1185" height="806" alt="12" src="https://github.com/user-attachments/assets/fe3a23e6-eadc-4496-9770-f183aafc6def" />
+
 # Output:
+<img width="1185" height="806" alt="12" src="https://github.com/user-attachments/assets/10dc25dd-f4f3-419a-bbaa-7b7254da628a" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -101,7 +109,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 10: 
   Stop
 # Program:
+<img width="1433" height="546" alt="13" src="https://github.com/user-attachments/assets/e0272040-7194-4fe7-87da-5950b12e9e8f" />
+
 # Output:
+<img width="1433" height="546" alt="13" src="https://github.com/user-attachments/assets/e2388a3e-4ff9-48f2-9562-b6f95ceb96f3" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -135,7 +147,11 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 8:
   Stop
 # Program:
+<img width="1272" height="803" alt="14" src="https://github.com/user-attachments/assets/9852559f-5a07-4d17-aa34-9666dcd45f4c" />
+
 # Output:
+<img width="1272" height="803" alt="14" src="https://github.com/user-attachments/assets/5fb83230-6181-4cb8-b80d-02f13c430b54" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
@@ -167,9 +183,14 @@ Thus, the program was implemented and executed successfully, and the required ou
 ### Step 7: 
   Print all words that are not marked as duplicates.
 ### Step 8: 
+
   Stop
 # Program:
+<img width="1415" height="852" alt="15" src="https://github.com/user-attachments/assets/792cb057-74b9-4b12-acc6-db46b982df36" />
+
 # Output:
+<img width="1415" height="852" alt="15" src="https://github.com/user-attachments/assets/f3713ab1-1bc4-4312-bc02-41ec622eb6d1" />
+
 # Result: 
 Thus, the program was implemented and executed successfully, and the required output was obtained.
 
